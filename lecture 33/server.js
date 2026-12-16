@@ -10,5 +10,5 @@ const hash=bcrypt.hashSync(password2,salt);
 console.log(hash);
 
 // console.log(typeof `${hash}`);
-const result=bcrypt.compareSync("Bob@1234",`${hash}`);
+const result=bcrypt.compareSync("Bob@123",`${hash}`);
 console.log(result);
